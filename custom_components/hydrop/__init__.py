@@ -17,7 +17,7 @@ from .const import (
     DOMAIN,
     MIN_SCAN_INTERVAL,
 )
-from .sensor import HydropDataUpdateCoordinator
+from .sensor import HydropDataUpdateCoordinator, get_store
 
 _PLATFORMS: list[Platform] = [Platform.SENSOR]
 
@@ -52,3 +52,8 @@ async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     if unload_ok := await hass.config_entries.async_unload_platforms(entry, _PLATFORMS):
         hass.data[DOMAIN].pop(entry.entry_id)
     return unload_ok
+
+
+async def async_remove_entry(hass: HomeAssistant, entry: ConfigEntry) -> None:
+    """Delete the stored readings of a removed config entry."""
+    await get_store(hass, entry.entry_id).async_remove()
