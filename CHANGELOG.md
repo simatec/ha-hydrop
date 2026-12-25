@@ -1,4 +1,12 @@
 ## Changelog
+### 0.3.2 (2026-12-25)
+* (simatec) Fix daily consumption being reset to 0 on restart or reload (#14)
+* (simatec) Fix daily reset to happen at local midnight instead of UTC (#14)
+* (simatec) Fix daily consumption always being 0 at long polling intervals
+* (simatec) Fix flow rate dropping to 0 when no new reading is available
+* (simatec) Fix negative values after a meter replacement
+* (simatec) Change state class of daily consumption to total with last_reset
+
 ### 0.3.1 (2026-11-17)
 * (simatec) Fix device class of flow rate sensor for the energy dashboard (volume_flow_rate)
 
