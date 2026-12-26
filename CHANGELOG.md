@@ -1,4 +1,9 @@
 ## Changelog
+### 0.3.3 (2026-12-26)
+* (simatec) Add HACS and hassfest validation
+* (simatec) Fix size of icon and logo
+* (simatec) Add integration category
+
 ### 0.3.2 (2026-12-25)
 * (simatec) Fix daily consumption being reset to 0 on restart or reload (#14)
 * (simatec) Fix daily reset to happen at local midnight instead of UTC (#14)
