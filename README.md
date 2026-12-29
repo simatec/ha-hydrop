@@ -73,15 +73,16 @@ Changes are applied immediately; the integration reloads automatically.
 
 ---
 
-## Sensor Attributes
+## Sensors
 
-The sensor provides the following data:
+The integration creates one device per water meter with four sensors:
 
-| Attribute | Description |
-|----------|-------------|
-| `state` | Current meter reading in m³ |
-| `timestamp` | Timestamp of the last measurement |
-| `meterValue` | Meter reading from the last measurement |
+| Sensor | Unit | Description |
+|--------|------|-------------|
+| **Water Meter Reading** | m³ | Current meter reading, usable in the energy dashboard |
+| **Average Flow Rate** | L/min | Average flow rate between the last two readings |
+| **Daily Consumption** | L | Consumption since local midnight |
+| **Last Measurement** | – | Timestamp of the last measurement |
 
 ---
 

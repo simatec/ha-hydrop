@@ -1,4 +1,8 @@
 ## Changelog
+### 0.3.4 (2026-12-29)
+* (simatec) Mask API key in setup and reconfigure dialogs
+* (simatec) Update sensor documentation
+
 ### 0.3.3 (2026-12-26)
 * (simatec) Add HACS and hassfest validation
 * (simatec) Fix size of icon and logo

@@ -21,6 +21,9 @@ from homeassistant.helpers.selector import (
     NumberSelector,
     NumberSelectorConfig,
     NumberSelectorMode,
+    TextSelector,
+    TextSelectorConfig,
+    TextSelectorType,
 )
 
 from .const import (
@@ -48,11 +51,15 @@ SCAN_INTERVAL_SELECTOR = NumberSelector(
     )
 )
 
+API_KEY_SELECTOR = TextSelector(
+    TextSelectorConfig(type=TextSelectorType.PASSWORD)
+)
+
 SCHEMA_DEVICE = vol.Schema(
     {
         vol.Required(CONF_SENSOR_NAME, default=DEFAULT_SENSOR_NAME): cv.string,
         vol.Required(CONF_DEVICE_NAME): cv.string,
-        vol.Required(CONF_API_KEY): cv.string,
+        vol.Required(CONF_API_KEY): API_KEY_SELECTOR,
         vol.Required(
             CONF_SCAN_INTERVAL, default=DEFAULT_SCAN_INTERVAL
         ): SCAN_INTERVAL_SELECTOR,
@@ -154,7 +161,7 @@ class HydropFlowHandler(ConfigFlow, domain=DOMAIN):
         schema = vol.Schema(
             {
                 vol.Required(CONF_SENSOR_NAME): cv.string,
-                vol.Required(CONF_API_KEY): cv.string,
+                vol.Required(CONF_API_KEY): API_KEY_SELECTOR,
             }
         )
         return self.async_show_form(
