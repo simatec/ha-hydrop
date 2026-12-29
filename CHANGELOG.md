@@ -1,4 +1,9 @@
 ## Changelog
+### 0.3.5 (2026-12-29)
+* (simatec) Integration is now available in the Home Assistant Marketplace (HACS default)
+* (simatec) Update installation instructions
+* (simatec) Add PayPal and GitHub Sponsors links
+
 ### 0.3.4 (2026-12-29)
 * (simatec) Mask API key in setup and reconfigure dialogs
 * (simatec) Update sensor documentation
