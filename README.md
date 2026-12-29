@@ -2,13 +2,18 @@
 
 Home Assistant integration for connecting Hydrop water meters via the Hydrop Cloud API.
 
-[![Static Badge](https://img.shields.io/badge/HACS-Custom-41BDF5?style=for-the-badge&logo=homeassistantcommunitystore&logoColor=white)](https://github.com/hacs/integration)
+[![Marketplace](https://img.shields.io/badge/Marketplace-HACS%20Default-41BDF5?style=for-the-badge&logo=homeassistantcommunitystore&logoColor=white)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=simatec&repository=ha-hydrop&category=integration)
 ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/simatec/ha-hydrop/total?style=for-the-badge)
 ![GitHub Issues or Pull Requests](https://img.shields.io/github/issues/simatec/ha-hydrop?style=for-the-badge)
 
 ![GitHub Release Date](https://img.shields.io/github/release-date-pre/simatec/ha-hydrop?style=for-the-badge&label=Latest%20Beta%20Release) [![GitHub Release](https://img.shields.io/github/v/release/simatec/ha-hydrop?include_prereleases&style=for-the-badge)](https://github.com/simatec/ha-hydrop/releases)
 
 ![GitHub Release Date](https://img.shields.io/github/release-date/simatec/ha-hydrop?style=for-the-badge&label=Latest%20Release) [![GitHub Release](https://img.shields.io/github/v/release/simatec/ha-hydrop?style=for-the-badge)](https://github.com/simatec/ha-hydrop/releases)
+
+**If you like this integration, please consider supporting its development:**
+
+[![Donate](https://img.shields.io/badge/paypal-donate%20|%20spenden-blue.svg?style=for-the-badge&logo=paypal)](https://paypal.me/mk1676)
+[![GitHub Sponsors](https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86&style=for-the-badge)](https://github.com/sponsors/simatec)
 
 ---
 
@@ -29,15 +34,23 @@ This integration connects Hydrop water meters to Home Assistant via the official
 
 ## Installation
 
-### HACS (recommended)
+The integration is part of the default catalog, so you don't need to add a custom repository.
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=simatec&repository=ha-hydrop&category=Integration)
+### Marketplace (recommended, Home Assistant 2026.11 or newer)
+
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=simatec&repository=ha-hydrop&category=integration)
+
+1. Open **Settings** → **Marketplace** in Home Assistant
+2. Search for **Hydropmeter** and download the integration
+3. Restart Home Assistant
+
+### HACS (Home Assistant 2026.10 or older)
+
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=simatec&repository=ha-hydrop&category=integration)
 
 1. Open HACS in Home Assistant
-2. Click **Custom Repositories**
-3. Enter `https://github.com/simatec/ha-hydrop` as the repository, Category: **Integration**
-4. Search for and install the **Hydrop** integration
-5. Restart Home Assistant
+2. Search for **Hydropmeter** and download the integration
+3. Restart Home Assistant
 
 ### Manual Installation
 
